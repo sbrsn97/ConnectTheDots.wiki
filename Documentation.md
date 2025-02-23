@@ -4,7 +4,7 @@
 
 SPARQL (SPARQL Protocol and RDF Query Language) is a query language for retrieving and manipulating data stored in RDF (Resource Description Framework) format. Wikidata uses SPARQL to allow users to query its structured knowledge base.
 
-## **2. Understanding Wikidata Identifiers: **``** and **``
+## 2. Understanding Wikidata Identifiers: **``** and **
 
 - **(Entity ID):** Represents an item (e.g., `Q7889` is the item for *video games*).
 - **(Property ID):** Represents an attribute/property of an item (e.g., `P136` is *genre*).
