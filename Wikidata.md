@@ -13,5 +13,8 @@ Welcome to the SWE573 wiki!
 
     **Semantic Queries:** Uses SPARQL for querying its structured data.
 
-## SPARQL Service
-- [SPARQL_examples](SPARQL_Examples)
+# SPARQL Service
+## Documentation
+- [Documentation](SPARQL_Documentation)
+## Examples
+- [Examples](SPARQL_Examples)
