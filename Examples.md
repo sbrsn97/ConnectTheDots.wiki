@@ -6,7 +6,7 @@ SELECT ?game ?gameLabel ?genreLabel ?unitsSold WHERE {
         wdt:P136 ?genre;    # Genre
         wdt:P2664 ?unitsSold.  # Units Sold
 
-  FILTER(?genre = wd:Q744038)  # First-Person Shooter (FPS)
+  FILTER(?genre = wd:Q744038)  # Role-Playing Games (RPG)
 
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
