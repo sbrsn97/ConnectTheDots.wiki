@@ -15,6 +15,6 @@ Welcome to the SWE573 wiki!
 
 # SPARQL Service
 ## Documentation
-- [Documentation](SPARQL_Documentation)
+- [Documentation](Documentation)
 ## Examples
-- [Examples](SPARQL_Examples)
+- [Examples](Examples)
