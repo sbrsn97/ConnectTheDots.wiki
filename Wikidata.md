@@ -1,17 +1,32 @@
 Welcome to the SWE573 wiki!
 # Research
-- Wikidata, a free and open knowledge base, allows both humans and machines to read and edit its structured data. It serves as the central repository for the organized data of its sister projects, including Wikipedia, Wikivoyage, Wiktionary, Wikisource, and more. 
-- Some of the key features of Wikidata are listed below.
+## 1. What is Wikidata?
+- **Definition:** Wikidata is a free, collaborative, multilingual knowledge base that stores structured data. It serves as a central source of data for Wikimedia projects (e.g., Wikipedia) and external applications.
+- **Purpose:** Provide machine-readable data to support facts, interlinking, and queries across languages and projects.
 
-    **Structured Data:** Stores information in a format that can be easily queried and processed.
+## 2. How Does Wikidata Work?
+- **Collaborative Editing:** Users and bots add/edit data via a web interface or APIs.
+- **Structured Data:** Information is stored as items (e.g., "Paris"), properties (e.g., "population"), and statements (e.g., "Paris has a population of 2.2 million").
+- **Querying:** Data can be retrieved via the [Wikidata Query Service (SPARQL)](https://query.wikidata.org/).
 
-    **Multilingual:** Supports multiple languages, allowing data to be accessed globally.
+## 3. Data Structure
+- Wikidata uses a graph-based model where:
 
-    **Collaborative:** Anyone can edit and contribute, just like Wikipedia.
+    **Nodes** = Items (e.g., Q123) or Values (e.g., strings, dates).
 
-    **Linked Data:** Connects with other databases, enhancing interoperability.
+    **Edges** = Properties (e.g., P31 = "instance of").
 
-    **Semantic Queries:** Uses SPARQL for querying its structured data.
+**Key Components**
+Component | Description | Example
+-- | -- | --
+Item (QID) | Represents a real-world entity, concept, or event. Identified by Q+number. | Q90 = Paris
+Property (PID) | Defines relationships or attributes. Identified by P+number. | P31 = "instance of"
+Statement | A claim linking an item to a value via a property. May include qualifiers. | Q90 → P31 → Q5119 (capital)
+Qualifier | Adds context to a statement (e.g., temporal constraints). | P580 = "start time" → 1984
+Reference | Source supporting a statement (e.g., a book or URL). | P248 = "stated in" → Q1234
+
+For more properties check out [Property Explorer](https://prop-explorer.toolforge.org/)
+For more Wikidata tools check out [Tools](https://www.wikidata.org/wiki/Wikidata:Tools)
 
 # SPARQL Service
 ## Documentation
