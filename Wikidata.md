@@ -26,6 +26,7 @@ Qualifier | Adds context to a statement (e.g., temporal constraints). | P580 = "
 Reference | Source supporting a statement (e.g., a book or URL). | P248 = "stated in" → Q1234
 
 For more properties check out [Property Explorer](https://prop-explorer.toolforge.org/)
+
 For more Wikidata tools check out [Tools](https://www.wikidata.org/wiki/Wikidata:Tools)
 
 # SPARQL Service
