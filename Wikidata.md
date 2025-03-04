@@ -77,6 +77,17 @@ P585 | Point in time | Specific date for a statement.
 P459 | Determination method | How a value was determined (e.g., "census").
 P518 | Applies to part | Specific part of an item (e.g., "engine of a car").
 
+**Example Statements**
+Subject (QID) | Property (PID) | Value (QID or Literal) | Qualifiers
+-- | -- | -- | --
+Q90 (Paris) | P31 (instance of) | Q515 (city) | None
+Q90 (Paris) | P1082 (population) | 2.2 million | P585 (point in time) → 2023
+Q1339 (Einstein) | P106 (occupation) | Q901 (scientist) | None
+Q1339 (Einstein) | P569 (date of birth) | 1879-03-14 | None
+Q185441 (Mona Lisa) | P170 (creator) | Q5597 (Leonardo da Vinci) | None
+
+
+
 
 
 
