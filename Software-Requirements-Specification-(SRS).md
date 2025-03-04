@@ -113,150 +113,150 @@ This section details each major feature, its description, and specific functiona
 ## 3.1 User Registration & Authentication
 
 ### 3.1.1 Description
+
 The system must allow new users to sign up, store their credentials, and authenticate them upon login. Users may also specify their profession or area of expertise.
 
 ### 3.1.2 Functional Requirements
 
-    FR-1: The system shall allow new users to register with a unique username, valid email, and password.
-    FR-2: The system shall require users to confirm their email before granting full access (optional, depending on the scope).
-    FR-3: The system shall allow users to reset their password using a secure mechanism.
-    FR-4: The system shall enable users to update their profile (e.g., profession, expertise).
+- The system shall allow new users to register with a unique username, valid email, and password.
+- The system shall enable users to update their profile (e.g., profession, expertise).
 
 ## 3.2 Node Creation & Management
 
 ### 3.2.1 Description
+
 A “node” represents a concept or topic. Users can create nodes with titles, descriptions, tags, and relevant metadata. Each node’s changes are versioned.
 
 ### 3.2.2 Functional Requirements
 
-    FR-5: The system shall allow authorized users to create new nodes with a title, description, and tags.
-    FR-6: The system shall maintain a version history of changes for each node (including creation, edits, and deletions).
-    FR-7: The system shall allow node owners (or admins) to mark a node as private.
+- The system shall allow authorized users to create new nodes with a title, description, and tags.
+- The system shall maintain a version history of changes for each node (including creation, edits, and deletions).
+- The system shall allow node owners (or admins) to mark a node as private.
 
 ## 3.3 Connection Management
 
 ### 3.3.1 Description
+
 Users can link nodes to illustrate relationships (e.g., “Topic A is related to Topic B”).
 
 ### 3.3.2 Functional Requirements
 
-    FR-8: The system shall allow users to connect two existing nodes with a labeled relationship (e.g., “related to,” “depends on,” etc.).
-    FR-9: The system shall allow users to disconnect nodes, removing the relationship link.
-    FR-10: The system shall log each connection and disconnection event with timestamps and user IDs.
+- The system shall allow users to connect two existing nodes with a labeled relationship (e.g., “related to,” “depends on,” etc.).
+- The system shall allow users to disconnect nodes, removing the relationship link.
+- The system shall log each connection and disconnection event with timestamps and user IDs.
 
 ## 3.4 Wikidata Integration
 
 ### 3.4.1 Description
+
 Nodes can fetch additional data from Wikidata to enrich information.
 
 ### 3.4.2 Functional Requirements
 
-    FR-11: The system shall allow users to query Wikidata for relevant data about a node (e.g., summary, aliases, references).
-    FR-12: The system shall display fetched data in an organized format within the node’s detail page.
-    FR-13: The system should handle errors or unavailability of the Wikidata API gracefully.
+- The system shall allow users to query Wikidata for relevant data about a node (e.g., summary, aliases, references).
+- The system shall display fetched data in an organized format within the node’s detail page.
+- The system should handle errors or unavailability of the Wikidata API gracefully.
 
 ## 3.5 AI-Based Features (Future)
 
 ### 3.5.1 Description
+
 AI-driven features could recommend related nodes or highlight missing links.
 
 ### 3.5.2 Functional Requirements (Planned)
 
-    FR-14: The system should be designed in a modular way to integrate AI modules later.
-    FR-15: (Future) The AI feature may analyze existing connections to suggest potential new links or related topics.
+- The system should be designed in a modular way to integrate AI modules later.
+- (Future) The AI feature may analyze existing connections to suggest potential new links or related topics.
 
 ## 3.6 Voting System (Future)
 
 ### 3.6.1 Description
+
 Users can vote or rate nodes, influencing which nodes appear more prominently.
 
 ### 3.6.2 Functional Requirements (Planned)
 
-    FR-16: The system should allow each user to upvote or downvote a node once.
-    FR-17: Votes should be tracked in the database to prevent duplicate voting.
+- The system should allow each user to upvote or downvote a node once.
+- Votes should be tracked in the database to prevent duplicate voting.
 
 ## 3.7 Security & Privacy
 
 ### 3.7.1 Description
+
 The system must ensure data is protected and private nodes are accessible only to authorized users.
 
 ### 3.7.2 Functional Requirements
 
-    FR-18: The system shall require user authentication for creating, editing, or deleting nodes.
-    FR-19: Private nodes shall only be visible to their owners and admins (unless shared explicitly).
-    FR-20: The system shall encrypt sensitive user information (passwords, personal data).
+- The system shall require user authentication for creating, editing, or deleting nodes.
+- Private nodes shall only be visible to their owners and admins (unless shared explicitly).
+- The system shall encrypt sensitive user information (passwords, personal data).
 
 ## 3.8 History & Versioning
 
 ### 3.8.1 Description
+
 All changes to nodes and their connections should be tracked for accountability.
 
 ### 3.8.2 Functional Requirements
 
-    FR-21: The system shall store the date, time, user ID, and description of each change.
-    FR-22: Users with appropriate permissions (owner, admin) shall be able to revert a node to a previous version.
+- The system shall store the date, time, user ID, and description of each change.
+- Users with appropriate permissions (owner, admin) shall be able to revert a node to a previous version.
 
 # 4. External Interface Requirements
 ## 4.1 User Interfaces
 
-    Web Interface: A responsive web interface for desktop and mobile browsers.
-    UI Elements: Forms for registration, node creation, connection visualization, etc.
+**Web Interface:** A responsive web interface for desktop and mobile browsers.
+**UI Elements:** Forms for registration, node creation, connection visualization, etc.
 
 ## 4.2 Hardware Interfaces
 
-    No specialized hardware interfaces are required; only a standard web server environment.
+- No specialized hardware interfaces are required; only a standard web server environment.
 
 ## 4.3 Software Interfaces
 
-    Database: Either MySQL, MongoDB, or PostgreSQL.
-    External API: Wikidata API for retrieving structured data about topics.
+**Database:** Either MySQL, MongoDB, or PostgreSQL.
+**External API:** Wikidata API for retrieving structured data about topics.
 
 ## 4.4 Communication Interfaces
 
-    HTTP/HTTPS: Communication between client (browser) and server.
-    REST API: The system may expose a REST API for data retrieval or integration with AI modules.
+**HTTP/HTTPS:** Communication between client (browser) and server.
+**REST API:** The system may expose a REST API for data retrieval or integration with AI modules.
 
 # 5. Non-Functional Requirements
 ## 5.1 Performance Requirements
 
-    NFR-1: The system should respond to typical user requests (e.g., creating a node, viewing connections) within 2 seconds on average.
-    NFR-2: Queries to Wikidata should be cached or handled in a way that does not exceed 3 seconds on average.
-
 ## 5.2 Reliability & Availability
-
-    NFR-3: The system should be available 99% of the time during scheduled hours.
-    NFR-4: Automated backups should occur at least once per day to prevent data loss.
 
 ## 5.3 Usability
 
-    NFR-5: The interface should be intuitive enough that a first-time user can create a node and connect it without needing a tutorial.
-    NFR-6: Provide inline tooltips or help icons for key features (node creation, linking, etc.).
+- The interface should be intuitive enough that a first-time user can create a node and connect it without needing a tutorial.
 
 ## 5.4 Security
 
-    NFR-7: All sensitive data (passwords, tokens) must be stored in encrypted form.
-    NFR-8: Private node content must not be exposed via public endpoints.
+- All sensitive data (passwords, tokens) must be stored in encrypted form.
+- Private node content must not be exposed via public endpoints.
 
 ## 5.5 Scalability
 
-    NFR-9: The system’s architecture should allow the integration of future features (AI, voting) without major refactoring.
-    NFR-10: The system should handle at least 100 concurrent users initially, with room to expand.
+- The system’s architecture should allow the integration of future features (AI, voting) without major refactoring.
+- The system should handle at least 100 concurrent users initially, with room to expand.
 
 ## 5.6 Maintainability
 
-    NFR-11: Code should follow standard naming and documentation conventions so new team members can onboard quickly.
-    NFR-12: Provide an admin dashboard or logs to monitor node changes, user activities, and system errors.
+- Code should follow standard naming and documentation conventions so new team members can onboard quickly.
+- Provide an admin dashboard or logs to monitor node changes, user activities, and system errors.
 
 # 6. Other Requirements
 
-    Compliance: Must follow university guidelines for student data privacy (if applicable).
-    Localization: (Optional) The system could support multiple languages in the future.
+**Localization:** (Optional) The system could support multiple languages in the future.
 
 # 7. Appendices (Optional)
 
-    Appendix A: Mock-up screenshots or wireframes of the user interface.
-    Appendix B: Detailed data model diagrams (ER diagrams, etc.).
-    Appendix C: API endpoint references (for future AI modules).
+**Appendix A:** Mock-up screenshots or wireframes of the user interface.
+
+**Appendix B:** Detailed data model diagrams (ER diagrams, etc.).
+
+**Appendix C:** API endpoint references (for future AI modules).
 
 # 8. Revision History
 Version | Date | Description | Author
