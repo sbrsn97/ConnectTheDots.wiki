@@ -102,4 +102,52 @@ For more Wikidata tools check out [Tools](https://www.wikidata.org/wiki/Wikidata
 - [Examples](Examples)
 
 # REST API Service
+**1. Exploring the Wikidata API for Data Retrieval**
+
+Wikidata provides a **RESTful API** for programmatic access to its data. 
+The API allows you to:
+- Retrieve information about items, properties, and statements.
+- Search for entities by label or description.
+- Fetch data in JSON format for easy integration into your application.
+
+**Key Endpoints**
+Endpoint | Description
+-- | --
+https://www.wikidata.org/w/api.php | Base URL for all API requests.
+action=wbgetentities | Fetch detailed information about one or more entities (items/properties).
+action=query | Search for entities by label or description.
+action=wbsearchentities | Search for entities using a search term.
+
+
+**Example:** Fetching Data for "Paris" (Q90)
+
+```bash
+https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q90&format=json
+```
+
+**Parameters:**
+- ids: The QID of the item (e.g., Q90).
+
+- format: Output format (e.g., json).
+
+**Response:**
+- Includes labels, descriptions, aliases, and statements for the item.
+
+**Example:** Searching for "Albert Einstein"
+
+```bash
+https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Albert%20Einstein&language=en&format=json
+```
+**Parameters:**
+
+- search: The search term.
+
+- language: Language for labels and descriptions (e.g., en for English).
+
+**Response:**
+
+- Returns a list of matching entities with their QIDs, labels, and descriptions.
+
+### API Documentation
+
 - For API Documentation check out this [link](https://www.wikidata.org/w/api.php)
