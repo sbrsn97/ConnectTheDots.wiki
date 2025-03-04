@@ -100,3 +100,6 @@ For more Wikidata tools check out [Tools](https://www.wikidata.org/wiki/Wikidata
 - [Documentation](Documentation)
 ## Examples
 - [Examples](Examples)
+
+# REST API Service
+- For API Documentation check out this [link](https://www.wikidata.org/w/api.php)
